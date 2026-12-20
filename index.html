@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en-GB" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Obed Agyemang | IT, Data and Cyber Security</title>
+<meta name="description" content="Obed Agyemang, MSc Information Technology with Project Management student at the University of the West of Scotland. Data, cloud, networking and cyber security.">
+<meta name="theme-color" content="#07090d">
+<link rel="canonical" href="https://www.obedagyemang.online/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Obed Agyemang | IT, Data and Cyber Security">
+<meta property="og:description" content="MSc IT with Project Management student in Paisley. Data, cloud, networking and security.">
+<meta property="og:url" content="https://www.obedagyemang.online/">
+<meta property="og:image" content="https://www.obedagyemang.online/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Obed Agyemang","jobTitle":"IT, Data and Cyber Security","url":"https://www.obedagyemang.online/","address":{"@type":"PostalAddress","addressLocality":"Paisley","addressCountry":"GB"},"alumniOf":"University of the West of Scotland","email":"mailto:agyemangobed88@gmail.com"}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="boot" id="boot" aria-hidden="true">
+  <pre id="bootText"></pre>
+</div>
+
+<canvas id="particles" aria-hidden="true"></canvas>
+
+<header class="site-head">
+  <nav class="nav glass" aria-label="Main">
+    <a class="brand" href="#top"><span class="brand-mark">OA</span><span><strong>Obed Agyemang</strong><small>IT · DATA · SECURITY</small></span></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#workflow">How I work</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#journey">Journey</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn btn-accent btn-sm" href="/Obed-Agyemang-CV.pdf" download>Download CV</a>
+    <span class="nav-beam" aria-hidden="true"></span>
+  </nav>
+  <div class="ticker" aria-label="Skill highlights">
+    <div class="ticker-track" id="ticker"></div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="hero-copy reveal">
+      <div class="status-bar glass">
+        <span class="dot live"></span><span>Open to opportunities</span>
+        <code>OA-2026</code>
+        <a href="#skills" class="mini">Skills</a>
+        <a href="/Obed-Agyemang-CV.pdf" class="mini" download>CV</a>
+      </div>
+      <h1>Analyse the data.<br>Build the system.<br><span class="accent-text">Secure the result.</span><span class="cursor" aria-hidden="true"></span></h1>
+      <p class="lead">I'm Obed, an MSc Information Technology with Project Management student at the University of the West of Scotland in Paisley, working across data, cloud, networking and cyber security.</p>
+      <div class="cta-row">
+        <a class="btn btn-accent" href="#skills">Explore my skills</a>
+        <a class="btn btn-ghost" href="/Obed-Agyemang-CV.pdf" download>Download CV (PDF)</a>
+      </div>
+      <p class="reassure">CV available as PDF · Based in Paisley, Scotland</p>
+    </div>
+
+    <div class="device glass tilt reveal" id="device">
+      <div class="device-tabs" role="tablist" aria-label="Live demo">
+        <button role="tab" aria-selected="true" aria-controls="demo-analyse" id="tab-analyse" data-demo="analyse">1. Analyse</button>
+        <button role="tab" aria-selected="false" aria-controls="demo-build" id="tab-build" data-demo="build" tabindex="-1">2. Build</button>
+        <button role="tab" aria-selected="false" aria-controls="demo-secure" id="tab-secure" data-demo="secure" tabindex="-1">3. Secure</button>
+      </div>
+      <div class="device-body">
+        <div class="device-head">
+          <div><span class="mono-label">WORKSPACE</span><strong id="demoTitle">Data dashboard</strong></div>
+          <span class="pill pill-ok" id="demoBadge"><span class="dot"></span>Live</span>
+        </div>
+        <div class="demo" id="demo-analyse" role="tabpanel" aria-labelledby="tab-analyse">
+          <svg class="chart" viewBox="0 0 400 180" role="img" aria-label="Sample line chart drawing itself">
+            <g class="grid"><line x1="0" y1="45" x2="400" y2="45"/><line x1="0" y1="90" x2="400" y2="90"/><line x1="0" y1="135" x2="400" y2="135"/></g>
+            <path class="area" d="M0,150 L50,128 L100,136 L150,100 L200,108 L250,70 L300,80 L350,42 L400,52 L400,180 L0,180Z"/>
+            <path class="line" d="M0,150 L50,128 L100,136 L150,100 L200,108 L250,70 L300,80 L350,42 L400,52"/>
+          </svg>
+          <p class="demo-note">Sample data · cleaned in Python, presented as a dashboard</p>
+        </div>
+        <div class="demo" id="demo-build" role="tabpanel" aria-labelledby="tab-build" hidden>
+          <pre class="term" id="term"></pre>
+        </div>
+        <div class="demo" id="demo-secure" role="tabpanel" aria-labelledby="tab-secure" hidden>
+          <div class="alert-card">
+            <div class="alert-top"><span class="mono-label">SIEM ALERT · SAMPLE</span><span class="pill" id="alertState"><span class="dot"></span>Detected</span></div>
+            <p><strong>Multiple failed SSH logins</strong></p>
+            <p class="muted">Source 203.0.113.24 · 41 attempts · host lab-ubuntu-01</p>
+            <ol class="triage" id="triage">
+              <li>Correlate auth logs</li><li>Block source at firewall</li><li>Harden sshd config</li>
+            </ol>
+          </div>
+        </div>
+        <div class="device-foot">
+          <div class="masked"><span class="mono-label">CONTACT</span><code id="masked">agyemang•••••@gmail.com</code><button class="copy" id="copyBtn" type="button" aria-label="Copy email address">Copy</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="eyebrow reveal"><span>01 / 05</span>ABOUT</div>
+    <div class="about-grid">
+      <h2 class="reveal">From the classroom and the design studio to IT.</h2>
+      <div class="about-cards">
+        <article class="card glass tilt reveal"><span class="mono-label">NOW</span><h3>MSc IT with Project Management</h3><p>University of the West of Scotland, Paisley. Expected September 2026.</p></article>
+        <article class="card glass tilt reveal"><span class="mono-label">2023 TO 2025</span><h3>Primary teacher, Ghana</h3><p>Planned assessments to fixed deadlines and reported findings to the head teacher.</p></article>
+        <article class="card glass tilt reveal"><span class="mono-label">2014 TO 2019</span><h3>Graphic designer</h3><p>Logos, posters and print for local clients in CorelDRAW and Photoshop.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="workflow">
+    <div class="eyebrow reveal"><span>02 / 05</span>HOW I WORK</div>
+    <h2 class="reveal">From question to secure delivery</h2>
+    <div class="flow">
+      <div class="flow-line"><span id="flowFill"></span></div>
+      <article class="flow-step reveal"><b>01</b><h3>Discover</h3><p>Gather requirements from the people who will use the result, as I did with design clients.</p></article>
+      <article class="flow-step reveal"><b>02</b><h3>Plan</h3><p>Scope the work, set deadlines and agree how progress gets reported.</p></article>
+      <article class="flow-step reveal"><b>03</b><h3>Build</h3><p>Source and clean the data, write the code, set up the cloud or network pieces.</p></article>
+      <article class="flow-step reveal"><b>04</b><h3>Secure and ship</h3><p>Harden, monitor and check logs before handing over.</p></article>
+    </div>
+  </section>
+
+  <section class="section" id="skills">
+    <div class="eyebrow reveal"><span>03 / 05</span>SKILLS HUB</div>
+    <h2 class="reveal">Where I work</h2>
+    <p class="sub reveal">Pick an area to see the tools in it.</p>
+    <div class="hub reveal">
+      <div class="hub-bar glass" role="tablist" aria-label="Skill areas" id="hubBar"></div>
+      <svg class="hub-lines" viewBox="0 0 1000 120" preserveAspectRatio="none" aria-hidden="true" id="hubLines"></svg>
+      <div class="hub-core"><span>OA</span></div>
+      <div class="hub-detail glass" id="hubDetail" role="tabpanel" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section class="marquee-wrap" aria-label="Tools">
+    <div class="marquee" id="marquee"></div>
+  </section>
+
+  <section class="section" id="journey">
+    <div class="eyebrow reveal"><span>04 / 05</span>JOURNEY</div>
+    <h2 class="reveal">Education and experience</h2>
+    <ol class="timeline">
+      <li class="reveal"><span class="t-date">2025 to Sep 2026</span><div class="card glass"><h3>MSc Information Technology with Project Management</h3><p class="muted">University of the West of Scotland, Paisley</p></div></li>
+      <li class="reveal"><span class="t-date">2023 to 2025</span><div class="card glass"><h3>Teacher</h3><p class="muted">Aiyinase Catholic Primary School, Ghana</p><ul><li>Assessed pupils' progress and used results to target extra support.</li><li>Prepared exam papers to schedule and ran exams under the required conditions.</li><li>Reported findings to the head teacher with practical next steps.</li></ul></div></li>
+      <li class="reveal"><span class="t-date">2019 to 2023</span><div class="card glass"><h3>Bachelor of Education (Primary)</h3><p class="muted">Enchi College of Education, Ghana</p></div></li>
+      <li class="reveal"><span class="t-date">2014 to 2019</span><div class="card glass"><h3>Graphic Designer (Part Time)</h3><p class="muted">Joelind Business Centre, Ghana</p><ul><li>Designed logos, posters, flyers and business cards in CorelDRAW and Photoshop.</li><li>Agreed requirements with clients and revised work through to final print.</li></ul></div></li>
+      <li class="reveal"><span class="t-date">2015 to 2017</span><div class="card glass"><h3>WASSCE</h3><p class="muted">Shama Senior High School, Ghana</p></div></li>
+    </ol>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="eyebrow reveal"><span>05 / 05</span>CONTACT</div>
+    <h2 class="reveal">Let's talk</h2>
+    <form class="terminal glass reveal" id="contactForm" novalidate>
+      <p class="mono-label">$ contact --to obed</p>
+      <label>--name <input name="name" required autocomplete="name"></label>
+      <label>--email <input name="email" type="email" required autocomplete="email"></label>
+      <label>--message <textarea name="message" rows="4" required></textarea></label>
+      <div class="cta-row"><button class="btn btn-accent" type="submit">Send via email</button><a class="btn btn-ghost" href="mailto:agyemangobed88@gmail.com">agyemangobed88@gmail.com</a></div>
+      <p class="form-status" id="formStatus" role="status"></p>
+    </form>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>© 2026 Obed Agyemang · Paisley, Scotland</p>
+  <p class="muted">Logos from <a href="https://simpleicons.org">Simple Icons</a> (CC0); trademarks belong to their owners.</p>
+</footer>
+
+<button class="theme-toggle glass" id="themeToggle" type="button" aria-label="Switch to light theme"><span></span></button>
+
+<script type="module" src="/script.js"></script>
+</body>
+</html>
